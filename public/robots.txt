@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahadahmed.is-a.dev/sitemap.xml
