@@ -619,7 +619,7 @@ function App() {
           ))}
           <li className="nav-resume-item">
             <a
-              href="/Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
+              href="./Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
               download="Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
@@ -668,7 +668,7 @@ function App() {
           <div className="hero-cta">
             <a href="#projects" className="btn btn--primary">View Projects</a>
             <a
-              href="/Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
+              href="./Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
               download="Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
@@ -748,7 +748,7 @@ function App() {
             </div>
             <div className="about-resume-actions">
               <a
-                href="/Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
+                href="./Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
                 download="Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -757,7 +757,7 @@ function App() {
                 Download PDF (109 KB) 📥
               </a>
               <a
-                href="/Ahad_Ahmed_Choudhary_Data_Analyst_Resume.doc"
+                href="./Ahad_Ahmed_Choudhary_Data_Analyst_Resume.doc"
                 download="Ahad_Ahmed_Choudhary_Data_Analyst_Resume.doc"
                 className="btn btn--secondary"
               >
@@ -1122,7 +1122,7 @@ function App() {
                 Say Hello 👋
               </button>
               <a
-                href="/Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
+                href="./Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
                 download="Ahad_Ahmed_Choudhary_Data_Analyst_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1131,7 +1131,7 @@ function App() {
                 Download PDF 📥
               </a>
               <a
-                href="/Ahad_Ahmed_Choudhary_Data_Analyst_Resume.doc"
+                href="./Ahad_Ahmed_Choudhary_Data_Analyst_Resume.doc"
                 download="Ahad_Ahmed_Choudhary_Data_Analyst_Resume.doc"
                 className="btn btn--outline btn--lg"
               >
