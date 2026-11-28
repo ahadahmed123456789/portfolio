@@ -1,32 +1,66 @@
-# React + TypeScript + Vite
+# Ahad Ahmed Choudhary — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+[![Live Site](https://img.shields.io/badge/Live_Portfolio-ahadahmed.is--a.dev-8b5cf6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ahadahmed.is-a.dev)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-Currently, two official plugins are available:
+> Interactive, modern 2D animated portfolio built with **React**, **TypeScript**, **Vite**, and **GSAP (ScrollTrigger)**, showcasing data science & data analytics projects, predictive modeling, forecasting, interactive dashboards, and certifications.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Website**: [https://ahadahmed.is-a.dev](https://ahadahmed.is-a.dev)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Key Features
 
-## Expanding the Oxlint configuration
+- **GSAP 2D Animations**: Smooth scroll-triggered section reveals, staggered badges, gradient text animations, and an interactive scroll progress bar.
+- **Responsive Navigation**: Sticky frosted-glass navbar with active section spying and mobile hamburger navigation.
+- **Project Showcases**:
+  - **AI Resume Analyser Pro**: Multi-engine PDF parser with NLP skill extraction (spaCy), ATS compatibility scoring, and Streamlit dashboard.
+  - **Student Habits vs. Academic Performance**: Regression modeling (Linear Regression, Decision Tree, Random Forest) via GridSearchCV on 1,000 records ($R^2 = 0.72$).
+  - **Sales Data Analysis & Forecasting**: 12-month commercial transaction segmentation, predictive regression (RMSE 0.18), and time-series ARIMA forecasting (12% MAPE).
+- **Direct Resume Downloads**: One-click download options for updated PDF and DOC resumes.
+- **Interactive Contact Modal**: Integrated email quick-compose dialog, direct Gmail composer link, WhatsApp link, and clipboard copy utility.
+- **SEO & Social Optimization**: Configured OpenGraph meta tags, canonical links, sitemap, and robots.txt.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+---
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## 🛠️ Tech Stack
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+- **Frontend**: React 19, TypeScript, Vite
+- **Animations**: GSAP 3 & ScrollTrigger
+- **Styling**: Custom CSS variables, responsive grid & flexbox design
+- **Deployment**: GitHub Pages with automated GitHub Actions CI/CD
+- **Domain**: [is-a.dev](https://is-a.dev) (`ahadahmed.is-a.dev`)
+
+---
+
+## 💻 Local Development
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ahadahmed123456789/portfolio.git
+   cd portfolio
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the local development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 📬 Contact & Connect
+
+- **Portfolio**: [https://ahadahmed.is-a.dev](https://ahadahmed.is-a.dev)
+- **LinkedIn**: [linkedin.com/in/ahad-ahmed-choudhary-738b3135a](https://www.linkedin.com/in/ahad-ahmed-choudhary-738b3135a/)
+- **GitHub**: [github.com/ahadahmed123456789](https://github.com/ahadahmed123456789)
+- **Email**: [ahadahmedchoudhary786@gmail.com](mailto:ahadahmedchoudhary786@gmail.com)
