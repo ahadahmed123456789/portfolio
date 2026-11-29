@@ -82,7 +82,8 @@ const PROJECTS = [
       'Cleaned and validated a 1,000-record dataset resolving missing values, duplicates, and type inconsistencies across multiple input formats with full transformation documentation.',
     ],
     num: '02',
-    githubUrl: 'https://github.com/ahadahmed123456789',
+    liveUrl: 'https://student-performance-predictor.pages.dev/',
+    githubUrl: 'https://github.com/ahadahmed123456789/student-performance-predictor',
   },
   {
     title: 'Sales Data Analysis & Forecasting',
